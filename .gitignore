@@ -1,0 +1,26 @@
+node_modules/
+**/node_modules/
+**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+server/src/generated/prisma/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# Local database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sql.zip
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
